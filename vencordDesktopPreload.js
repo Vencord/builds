@@ -1,4 +1,4 @@
-// Vencord 4a96887
+// Vencord cc01694
 // Standalone: true
 // Platform: Universal
 // Updater Disabled: false
