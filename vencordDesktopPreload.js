@@ -1,4 +1,4 @@
-// Vencord d2ca11f
+// Vencord 7d6d15f
 // Standalone: true
 // Platform: Universal
 // Updater Disabled: false
