@@ -1,4 +1,4 @@
-// Vencord a272554
+// Vencord 6955774
 // Standalone: true
 // Platform: Universal
 // Updater Disabled: false
